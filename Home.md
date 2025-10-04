@@ -8,16 +8,12 @@
 
 - a Script that is more focused on the Bootloaders, But you have more options that can help you, How to solve Problems in the Monitor and more, The Perfect Use To use this Script is running it in Live User, Repair it with your emergency USB / microSD!
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
-[![Shell](https://img.shields.io/badge/Language-Shell-green)](https://opensource.org/licenses/MIT)
 ![Bash Script](https://img.shields.io/badge/bash_script-%23121011.svg?style=for-the-badge&logo=gnu-bash&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
 
-> [!NOTE]
-> This is a new version of Auto-GRUB-Repair-Script with aliases and more
+> [!TIP]
+> This Script is most Perfect in Arch Linux
 >
-
-***This Script is most Perfect in Arch Linux***
 
 ---
 
