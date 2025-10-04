@@ -20,6 +20,7 @@ Just is the Classic Version of GRUB Repair, More Stable + Recommended
 
 Reset the Monitor Config, And Reboot for you system
 
+#### ***and more***
 ## Quick Diagnostics
 
 Just Quick Diagnostics INFO
